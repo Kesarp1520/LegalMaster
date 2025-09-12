@@ -1,0 +1,56 @@
+Website named: Legal Master
+Colour scheme from figure but professional looking
+Features:
+anding Page UI*:
+   - Clean, modern legal-tech theme 
+- Hero section: Title "Simplify Legal Documents Instantly" with subtext.
+   - Call-to-action button: "Upload Document" and "Explore Laws".
+   - Continuous *typing cursor animation* in the hero text (e.g., typing out "Contracts... Agreements... Policies... Simplified.").
+2. *Core Features*:
+   a. *Document Simplifier*:
+      - Allow users to upload PDF/Word or paste text.
+      - Send text to *Gemini LLM* for plain-English summarization.
+      - Show results in a *card with fade-in animation*.
+      - Highlight *key obligations, risks, deadlines* automatically.
+
+   b. *Jargon Explainer*:
+      - Users can click a word/phrase in the text.
+      - Popup/tooltip gives a simplified explanation from Gemini.
+
+   c. *Laws Section (Detailed)*:
+      - Dedicated page called *"All Laws"*.
+      - Add all the laws with its section and articles and catergorize them.
+      - Each *article/section* should:
+        - Show *title + short description*.
+        - Have a "Simplify with Gemini" button → returns a *plain-English explanation with real-world example*.  
+
+      - Include a *global search bar* at the top:
+        - User can type a keyword like “Article 21” or “Section 420”.  
+        - Gemini fetches and explains the law in *simple terms*.  
+        - Search must work across all categories.  
+
+3. *Animations & UX*:
+   - Typing effect for headings (continuous typewriter cursor).
+   - Smooth fade/slide animations for cards and summaries.
+   - Loading animation (dots or spinner) while waiting for Gemini’s response.
+   - Expand/collapse laws with accordion-style animations.
+
+4. *Tech Stack*:
+   - *Frontend:* Html+Css+ javascript
+   - *Backend:* Node.js (API endpoints).
+   - *LLM Integration:* Gemini API for text summarization, simplification, and law explanations.
+   - *Data Source for Laws:* Store structured laws + sections in a JSON file or Firestore (e.g., { category, law, section, title, description }).
+   - *Optional:* Firebase for user authentication & saving simplified results.
+
+5. *User Flow*:
+   - Step 1: User lands on site → sees animated hero section.
+   - Step 2: User uploads/pastes a document → Gemini simplifies and highlights key clauses.
+   - Step 3: User can click highlighted terms → Gemini explains jargon.
+   - Step 4: User navigates to "All Laws" → browses by category → expands laws → sees articles/sections → clicks "Simplify" to get explanation.
+   - Step 5: User can also search directly by keyword/section → Gemini explains instantly.
+
+6. *Output Requirement*:
+   - Provide me *production-ready + Node.js code*.
+   - Ensure the typing animation, expandable law categories, article/section details, and law search are implemented.
+   - Connect all LLM calls to Gemini.
+   - Keep the design professional, minimal, and interactive.
